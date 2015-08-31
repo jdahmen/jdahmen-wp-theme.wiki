@@ -13,3 +13,4 @@ Included in the development of this theme are the following libraries, scripts a
 * [Google Fonts](https://www.google.com/fonts) (and MDN), provided fonts
 * [Sass](http://sass-lang.com/), to precompile large amounts of custom CSS and shivs
 * [Parallax.js](http://pixelcog.github.io/parallax.js/), creates a parallax background effect
+* [Prism.js](http://prismjs.com/), for display code in blog posts with syntax highlighting
